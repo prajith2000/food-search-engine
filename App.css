@@ -1,0 +1,19 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-image: url('https://bluemoonthaicafe.com/wp-content/uploads/2020/04/italian-food-background-1.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+h1 {
+  color: red;
+}
+
+.App {
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
